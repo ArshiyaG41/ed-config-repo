@@ -5,7 +5,7 @@ spring:
   http:
     serviceclient:
       user-service:
-        base-url: "lb://user-service"
+        base-url: lb://user-service
 
   datasource:
     url: jdbc:mysql://localhost:3306/post_db
