@@ -12,14 +12,12 @@ spring:
     username: root
     password: root
     driver-class-name: com.mysql.cj.jdbc.Driver
-  management:
-    endpoint:
-      web:
-        exposure:
-          include: refresh
-  
-  post:
-    welcome-message: "Welcome to our blog"
 
 server:
   port: 8082
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: refresh
